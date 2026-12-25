@@ -1,68 +1,29 @@
-### 72 rate spikes — 2026-12-24T21:58:48Z
+### 23 rate spikes — 2026-12-25T12:11:36Z
 
 | Store | Site | Was | Now | Why |
 |---|---|---|---|---|
-| [Amazon Prime Video](https://mt5-byte.github.io/rakuten-honey-tracker/#store=amazon-prime-video) | [Honey](https://www.joinhoney.com/shop/amazon-prime-video) | 8% | **20%** | crossed 10%; +12 points since last check; 2.5× the usual 8%; new all-time high |
-| [Babeyond](https://mt5-byte.github.io/rakuten-honey-tracker/#store=babeyond) | [Honey](https://www.joinhoney.com/shop/babeyond) | 9% | **20%** | crossed 10%; +11 points since last check; 2.2× the usual 9%; new all-time high |
-| [Cricket Wireless](https://mt5-byte.github.io/rakuten-honey-tracker/#store=cricketwireless) | [Honey](https://www.joinhoney.com/shop/cricket-wireless) | 4% | **20%** | crossed 10%; +16 points since last check; 5.0× the usual 4%; new all-time high |
-| [ScentBox.com](https://mt5-byte.github.io/rakuten-honey-tracker/#store=scentbox) | [Honey](https://www.joinhoney.com/shop/scent-box) | 1.5% | **20%** | crossed 10%; +18.5 points since last check; 13.3× the usual 1.5%; new all-time high |
-| [Yelp for Business](https://mt5-byte.github.io/rakuten-honey-tracker/#store=biz.yelp) | [Honey](https://www.joinhoney.com/shop/yelp-for-business-owners) | 14% | **20%** | +6 points since last check; new all-time high |
-| [Keeper Security](https://mt5-byte.github.io/rakuten-honey-tracker/#store=keepersecurity) | [Honey](https://www.joinhoney.com/shop/keeper-security) | 12% | **19%** | +7 points since last check |
-| [Tello Mobile](https://mt5-byte.github.io/rakuten-honey-tracker/#store=tello) | [Honey](https://www.joinhoney.com/shop/tello) | 18% | **19%** | new all-time high |
-| [AppSumo](https://mt5-byte.github.io/rakuten-honey-tracker/#store=appsumo) | [Honey](https://www.joinhoney.com/shop/appsumo) | 4% | **17%** | crossed 10%; +13 points since last check; 4.2× the usual 4% |
-| [Retro Stage](https://mt5-byte.github.io/rakuten-honey-tracker/#store=retro-stage) | [Honey](https://www.joinhoney.com/shop/retro-stage) | 11% | **16%** | +5 points since last check |
-| [ForeverMissed](https://mt5-byte.github.io/rakuten-honey-tracker/#store=forevermissed) | [Honey](https://www.joinhoney.com/shop/forevermissed) | not offered | **15%** | crossed 10%; 15.0× the usual 1% |
-| [KiwiCo](https://mt5-byte.github.io/rakuten-honey-tracker/#store=kiwico) | [Honey](https://www.joinhoney.com/shop/kiwico) | 10% | **15%** | +5 points since last check; new all-time high |
-| [Klook](https://mt5-byte.github.io/rakuten-honey-tracker/#store=klook) | [Honey](https://www.joinhoney.com/shop/klook-travel-us) | 9% | **15%** | crossed 10%; +6 points since last check |
-| [Molekule](https://mt5-byte.github.io/rakuten-honey-tracker/#store=molekule) | [Honey](https://www.joinhoney.com/shop/molekule) | 14% | **15%** | new all-time high |
-| [NAADAM](https://mt5-byte.github.io/rakuten-honey-tracker/#store=naadam) | [Honey](https://www.joinhoney.com/shop/naadam) | 4% | **12%** | crossed 10%; +8 points since last check; 3.0× the usual 4%; new all-time high |
-| [Sesame](https://mt5-byte.github.io/rakuten-honey-tracker/#store=sesame) | [Honey](https://www.joinhoney.com/shop/sesame) | 6% | **11%** | crossed 10%; +5 points since last check |
-| [Cavender's](https://mt5-byte.github.io/rakuten-honey-tracker/#store=cavenders) | [Honey](https://www.joinhoney.com/shop/cavenders) | 5% | **10%** | crossed 10%; +5 points since last check; 2.0× the usual 5%; new all-time high |
-| [DeerRun US](https://mt5-byte.github.io/rakuten-honey-tracker/#store=deerrun-us) | [Honey](https://www.joinhoney.com/shop/deerrun-us) | 9% | **10%** | crossed 10% |
-| [Neakasa](https://mt5-byte.github.io/rakuten-honey-tracker/#store=neakasa) | [Honey](https://www.joinhoney.com/shop/neakasa) | 8% | **10%** | crossed 10% |
-| [OMORPHO](https://mt5-byte.github.io/rakuten-honey-tracker/#store=omorpho) | [Honey](https://www.joinhoney.com/shop/omorpho) | 9% | **10%** | crossed 10% |
-| [Perricone MD](https://mt5-byte.github.io/rakuten-honey-tracker/#store=perriconemd) | [Honey](https://www.joinhoney.com/shop/perricone-md) | 5% | **10%** | crossed 10%; +5 points since last check; 2.0× the usual 5% |
-| [SEDETA](https://mt5-byte.github.io/rakuten-honey-tracker/#store=sedeta) | [Honey](https://www.joinhoney.com/shop/sedeta) | 1% | **10%** | crossed 10%; +9 points since last check; 10.0× the usual 1%; new all-time high |
-| [Victrola](https://mt5-byte.github.io/rakuten-honey-tracker/#store=victrola) | [Honey](https://www.joinhoney.com/shop/victrola) | 5% | **10%** | crossed 10%; +5 points since last check; 2.0× the usual 5% |
-| [Shop LC](https://mt5-byte.github.io/rakuten-honey-tracker/#store=shoplc) | [Honey](https://www.joinhoney.com/shop/liquidation-channel) | 6% | **9%** | new all-time high |
-| [Zeelool](https://mt5-byte.github.io/rakuten-honey-tracker/#store=zeelool) | [Honey](https://www.joinhoney.com/shop/zeelool-inc) | 6% | **8%** | new all-time high |
-| [Franklin Planner](https://mt5-byte.github.io/rakuten-honey-tracker/#store=franklinplanner) | [Honey](https://www.joinhoney.com/shop/franklin-planner) | 6% | **7%** | new all-time high |
-| [Glasses Shop](https://mt5-byte.github.io/rakuten-honey-tracker/#store=glassesshop) | [Honey](https://www.joinhoney.com/shop/glasses) | 5% | **7%** | new all-time high |
-| [Glasses.com](https://mt5-byte.github.io/rakuten-honey-tracker/#store=glasses) | [Honey](https://www.joinhoney.com/shop/glasses) | 5% | **7%** | new all-time high |
-| [T3](https://mt5-byte.github.io/rakuten-honey-tracker/#store=t3micro) | [Honey](https://www.joinhoney.com/shop/t3-micro) | 3% | **7%** | 2.3× the usual 3% |
-| [Alphalete](https://mt5-byte.github.io/rakuten-honey-tracker/#store=alphaleteathletics) | [Honey](https://www.joinhoney.com/shop/alphalete-athletics) | 5% | **6%** | new all-time high |
-| [Chelsey Smith Crowns](https://mt5-byte.github.io/rakuten-honey-tracker/#store=chelseysmithcrowns) | [Honey](https://www.joinhoney.com/shop/chelsey-smith-crowns) | 1% | **6%** | +5 points since last check; 6.0× the usual 1% |
-| [eufyMake](https://mt5-byte.github.io/rakuten-honey-tracker/#store=eufymake) | [Honey](https://www.joinhoney.com/shop/eufymake) | 5% | **6%** | new all-time high |
-| [Harney & Sons](https://mt5-byte.github.io/rakuten-honey-tracker/#store=harney) | [Honey](https://www.joinhoney.com/shop/harney) | 3% | **6%** | 2.0× the usual 3% |
-| [Sulwhasoo](https://mt5-byte.github.io/rakuten-honey-tracker/#store=sulwhasoo) | [Honey](https://www.joinhoney.com/shop/sulwhasoo) | 4% | **6%** | new all-time high |
-| [Visible](https://mt5-byte.github.io/rakuten-honey-tracker/#store=visible) | [Honey](https://www.joinhoney.com/shop/visible) | 2% | **6%** | 3.0× the usual 2% |
-| [BeachRiot](https://mt5-byte.github.io/rakuten-honey-tracker/#store=beachriot) | [Honey](https://www.joinhoney.com/shop/beachriot) | 4% | **5%** | new all-time high |
-| [Blue Bottle Coffee](https://mt5-byte.github.io/rakuten-honey-tracker/#store=bluebottlecoffee) | [Honey](https://www.joinhoney.com/shop/blue-bottle-coffee) | 3% | **5%** | new all-time high |
-| [Boscov's](https://mt5-byte.github.io/rakuten-honey-tracker/#store=boscovs) | [Honey](https://www.joinhoney.com/shop/boscovs) | 4% | **5%** | new all-time high |
-| [ohora US](https://mt5-byte.github.io/rakuten-honey-tracker/#store=ohora-us) | [Honey](https://www.joinhoney.com/shop/ohora-us) | 3% | **5%** | new all-time high |
-| [SeaWorld Orlando](https://mt5-byte.github.io/rakuten-honey-tracker/#store=seaworld-orlando) | [Honey](https://www.joinhoney.com/shop/seaworld-orlando) | 4% | **5%** | new all-time high |
-| [eDreams US](https://mt5-byte.github.io/rakuten-honey-tracker/#store=edreams-us) | [Honey](https://www.joinhoney.com/shop/edreams-us) | 3% | **4%** | new all-time high |
-| [Misen](https://mt5-byte.github.io/rakuten-honey-tracker/#store=misen) | [Honey](https://www.joinhoney.com/shop/misen) | 3% | **4%** | new all-time high |
-| [BODi](https://mt5-byte.github.io/rakuten-honey-tracker/#store=beachbody) | [Honey](https://www.joinhoney.com/shop/beachbody) | 1.5% | **3%** | 2.0× the usual 1.5% |
-| [Care.com](https://mt5-byte.github.io/rakuten-honey-tracker/#store=care) | [Honey](https://www.joinhoney.com/shop/care) | 2% | **3%** | new all-time high |
-| [Dick's Sporting Goods](https://mt5-byte.github.io/rakuten-honey-tracker/#store=dickssportinggoods) | [Honey](https://www.joinhoney.com/shop/dicks-sporting-goods) | 1% | **3%** | 3.0× the usual 1%; new all-time high |
-| [EuroOptic](https://mt5-byte.github.io/rakuten-honey-tracker/#store=europtic) | [Honey](https://www.joinhoney.com/shop/europtic) | 1% | **3%** | 3.0× the usual 1%; new all-time high |
-| [FlavCity](https://mt5-byte.github.io/rakuten-honey-tracker/#store=flavcity) | [Honey](https://www.joinhoney.com/shop/flavcity) | 2% | **3%** | new all-time high |
-| [Golf Galaxy](https://mt5-byte.github.io/rakuten-honey-tracker/#store=golfgalaxy) | [Honey](https://www.joinhoney.com/shop/golfsmith) | 1% | **3%** | 3.0× the usual 1%; new all-time high |
-| [HBX](https://mt5-byte.github.io/rakuten-honey-tracker/#store=hbx) | [Honey](https://www.joinhoney.com/shop/hbx) | 1.5% | **3%** | 2.0× the usual 1.5%; new all-time high |
-| [History By Mail](https://mt5-byte.github.io/rakuten-honey-tracker/#store=historybymail) | [Honey](https://www.joinhoney.com/shop/history-by-mail) | 1.5% | **3%** | 2.0× the usual 1.5%; new all-time high |
-| [Marathon Sports](https://mt5-byte.github.io/rakuten-honey-tracker/#store=marathonsports) | [Honey](https://www.joinhoney.com/shop/marathonsports) | 2% | **3%** | new all-time high |
-| [PetMeds](https://mt5-byte.github.io/rakuten-honey-tracker/#store=1800petmeds) | [Honey](https://www.joinhoney.com/shop/1-800-petmeds) | 0.5% | **3%** | 6.0× the usual 0.5% |
-| [Snagged & Bagged](https://mt5-byte.github.io/rakuten-honey-tracker/#store=snaggedandbagged) | [Honey](https://www.joinhoney.com/shop/snagged-and-bagged) | 1.5% | **3%** | 2.0× the usual 1.5% |
-| [Transparent Labs](https://mt5-byte.github.io/rakuten-honey-tracker/#store=transparentlabs) | [Honey](https://www.joinhoney.com/shop/transparent-labs) | 2% | **3%** | new all-time high |
-| [Champion USA](https://mt5-byte.github.io/rakuten-honey-tracker/#store=championusa) | [Honey](https://www.joinhoney.com/shop/championusa) | 1.5% | **2%** | new all-time high |
-| [Charles & Keith](https://mt5-byte.github.io/rakuten-honey-tracker/#store=charleskeith) | [Honey](https://www.joinhoney.com/shop/charles-keith) | 1% | **2%** | 2.0× the usual 1%; new all-time high |
-| [Cuisinart](https://mt5-byte.github.io/rakuten-honey-tracker/#store=cuisinart) | [Honey](https://www.joinhoney.com/shop/cuisinart-undefined) | 0.5% | **2%** | 4.0× the usual 0.5% |
-| [e.l.f. Cosmetics](https://mt5-byte.github.io/rakuten-honey-tracker/#store=elfcosmetics) | [Honey](https://www.joinhoney.com/shop/elf-cosmetics) | 1.5% | **2%** | new all-time high |
-| [Grunt Style](https://mt5-byte.github.io/rakuten-honey-tracker/#store=gruntstyle) | [Honey](https://www.joinhoney.com/shop/grunt-style-us) | 1.5% | **2%** | new all-time high |
-| [J&P Cycles](https://mt5-byte.github.io/rakuten-honey-tracker/#store=jpcycles) | [Honey](https://www.joinhoney.com/shop/j-p-cycles) | 1.5% | **2%** | new all-time high |
-| [My Medic](https://mt5-byte.github.io/rakuten-honey-tracker/#store=mymedic) | [Honey](https://www.joinhoney.com/shop/mymedic) | 1.5% | **2%** | new all-time high |
-
-…and 12 more on the site.
+| [The Curiosity Box](https://mt5-byte.github.io/rakuten-honey-tracker/#store=the-curiosity-box) | [Honey](https://www.joinhoney.com/shop/the-curiosity-box) | 18% | **20%** | new all-time high |
+| [Ubisoft](https://mt5-byte.github.io/rakuten-honey-tracker/#store=store-ubi) | [Honey](https://www.joinhoney.com/shop/ubisoft-us) | 4% | **17%** | crossed 10%; +13 points since last check; 4.2× the usual 4%; new all-time high |
+| [Loungefly](https://mt5-byte.github.io/rakuten-honey-tracker/#store=loungefly) | [Honey](https://www.joinhoney.com/shop/loungefly.com) | 14% | **15%** | new all-time high |
+| [Adam & Eve](https://mt5-byte.github.io/rakuten-honey-tracker/#store=adameve) | [Rakuten](https://www.rakuten.com/shop/adameve) | 5% | **12%** | crossed 10%; +7 points since last check; 2.4× the usual 5% |
+| [Hire-A-Helper](https://mt5-byte.github.io/rakuten-honey-tracker/#store=hireahelper) | [Honey](https://www.joinhoney.com/shop/hire-a-helper) | 1.5% | **12%** | crossed 10%; +10.5 points since last check; 8.0× the usual 1.5%; new all-time high |
+| [Beneunder](https://mt5-byte.github.io/rakuten-honey-tracker/#store=beneunder) | [Honey](https://www.joinhoney.com/shop/beneunder) | 10% | **11%** | new all-time high |
+| [CE4Less](https://mt5-byte.github.io/rakuten-honey-tracker/#store=ce4less) | [Honey](https://www.joinhoney.com/shop/ce4less) | 9% | **10%** | crossed 10%; new all-time high |
+| [Find Parking](https://mt5-byte.github.io/rakuten-honey-tracker/#store=find-parking) | [Honey](https://www.joinhoney.com/shop/find-parking) | 7% | **10%** | crossed 10% |
+| [BUBS Naturals](https://mt5-byte.github.io/rakuten-honey-tracker/#store=bubs-naturals) | [Honey](https://www.joinhoney.com/shop/bubs-naturals) | 2% | **6%** | 3.0× the usual 2%; new all-time high |
+| [Homes & Villas by Marriott Bonvoy](https://mt5-byte.github.io/rakuten-honey-tracker/#store=homes-and-villas.marriott) | [Honey](https://www.joinhoney.com/shop/marriott-homes-villas) | 4% | **6%** | new all-time high |
+| [LG Electronics](https://mt5-byte.github.io/rakuten-honey-tracker/#store=lg) | [Honey](https://www.joinhoney.com/shop/lg-electronics) | 5% | **6%** | new all-time high |
+| [Do-It-Yourself Pest Control](https://mt5-byte.github.io/rakuten-honey-tracker/#store=do-it-yourself-pest-control) | [Honey](https://www.joinhoney.com/shop/do-it-yourself-pest-control) | 3% | **5%** | new all-time high |
+| [RestaurantSupply.com](https://mt5-byte.github.io/rakuten-honey-tracker/#store=restaurantsupply) | [Honey](https://www.joinhoney.com/shop/restaurantsupplycom) | 4% | **5%** | new all-time high |
+| [ShopSimon (formerly Shop Premium Outlets)](https://mt5-byte.github.io/rakuten-honey-tracker/#store=shopsimon) | [Honey](https://www.joinhoney.com/shop/shop-premium-outlets) | 2% | **5%** | 2.5× the usual 2% |
+| [Athena Club](https://mt5-byte.github.io/rakuten-honey-tracker/#store=athenaclub) | [Honey](https://www.joinhoney.com/shop/athena-club-us) | 3% | **4%** | new all-time high |
+| [Catalina Crunch](https://mt5-byte.github.io/rakuten-honey-tracker/#store=catalinacrunch) | [Honey](https://www.joinhoney.com/shop/catalina-crunch) | 1% | **3%** | 3.0× the usual 1% |
+| [EnergyBits](https://mt5-byte.github.io/rakuten-honey-tracker/#store=energybits) | [Honey](https://www.joinhoney.com/shop/energybits) | 1% | **2%** | 2.0× the usual 1% |
+| [FarmHouse Fresh](https://mt5-byte.github.io/rakuten-honey-tracker/#store=farmhousefreshgoods) | [Honey](https://www.joinhoney.com/shop/farmhouse-fresh) | 0.5% | **1%** | 2.0× the usual 0.5%; new all-time high |
+| [Gametime](https://mt5-byte.github.io/rakuten-honey-tracker/#store=gametime) | [Honey](https://www.joinhoney.com/shop/gametime) | 0.5% | **1%** | 2.0× the usual 0.5%; new all-time high |
+| [Roborock](https://mt5-byte.github.io/rakuten-honey-tracker/#store=roborock) | [Honey](https://www.joinhoney.com/shop/roborock) | 0.5% | **1%** | 2.0× the usual 0.5%; new all-time high |
+| [Vego Garden](https://mt5-byte.github.io/rakuten-honey-tracker/#store=vegogarden) | [Honey](https://www.joinhoney.com/shop/vego-garden) | 0.5% | **1%** | 2.0× the usual 0.5%; new all-time high |
+| [Bank of America® Customized Cash Rewards Credit Card](https://mt5-byte.github.io/rakuten-honey-tracker/#store=bofacustomizedcashrewardscreditcard) | [Rakuten](https://www.rakuten.com/shop/bofacustomizedcashrewardscreditcard) | $125 | **$150** | 3.0× the usual $50 |
+| [Bank of America® Unlimited Cash Rewards Credit Card](https://mt5-byte.github.io/rakuten-honey-tracker/#store=bofaunlimitedcashrewardscreditcard) | [Rakuten](https://www.rakuten.com/shop/bofaunlimitedcashrewardscreditcard) | $50 | **$75** | 3.0× the usual $25; new all-time high |
 
 [Open the tracker](https://mt5-byte.github.io/rakuten-honey-tracker/) · [RSS feed](https://mt5-byte.github.io/rakuten-honey-tracker/data/feed.xml)
